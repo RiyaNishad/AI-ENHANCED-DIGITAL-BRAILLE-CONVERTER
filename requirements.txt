@@ -1,0 +1,10 @@
+tkinter
+opencv-python
+pillow
+pytesseract
+pyttsx3
+numpy
+scikit-learn
+tensorflow
+flask
+
